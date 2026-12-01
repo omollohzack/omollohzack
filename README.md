@@ -1,6 +1,6 @@
 # Hi, I'm Odiwuor Zacharia Omollo 👋
 
-Also written **Omolloh Zack** — @omollohzack on every platform.
+Also **Omolloh Zack** — @omollohzack on every platform.
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=900&color=00C853&center=true&vCenter=true&width=640&lines=AI+Engineer+%26+Full-Stack+Developer;Building+LLM+Apps+%26+AI+Agents;Open+Source+Contributor" alt="AI Engineer & Full-Stack Developer — Building LLM Apps & AI Agents — Open Source Contributor" />
