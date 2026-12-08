@@ -10,6 +10,8 @@ Also **Omolloh Zack** — @omollohzack on every platform.
 
 🟢 **Available now** — open to remote roles and freelance builds.
 
+🌐 **Portfolio:** [omollohzack.github.io](https://omollohzack.github.io/) — my work, papers and writing in one place.
+
 ---
 
 ## 🛠️ What I work with
@@ -57,6 +59,7 @@ The same work I offer freelance clients:
 
 ## 📫 Hire me / reach me
 
+- 🌐 Portfolio: https://omollohzack.github.io/
 - 🔗 LinkedIn: https://www.linkedin.com/in/odiwuor-zacharia
 - ✉️ Email: omollohzack2@gmail.com
 
