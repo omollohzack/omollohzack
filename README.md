@@ -25,6 +25,11 @@ Also **Omolloh Zack** — @omollohzack on every platform.
 - **Platform & cloud:** AWS (SQS / SNS), microservices, idempotent event-driven design
 - **Also:** Python (automation, data tooling), Solidity (smart-contract development & testing)
 
+## 🧠 Featured research: Tri-Mind AGI (Lordgrim Labs)
+
+### [tri-mind-agi — Worker, Sparse Observer, and Morality](https://github.com/lordgrim-labs/tri-mind-agi)
+Open research prototype toward **general intelligence**: a Worker that acts, a sparse Observer that chips in only on surprise/unease, and a Morality component that argues harm against benefit — distilled into one efficient on-device GGUF model (`Lordgrim v1.0.gguf`) with a memory that distills essence and discards dross. Measured honestly: Morality and sparse monitoring supported, Observer-as-fixer refuted so far. Paper, raw results, and kill criteria in the repo. First work of [Lordgrim Labs](https://github.com/lordgrim-labs).
+
 ## 🚀 Featured project
 
 ### [arbitrum-flashloan-research](https://github.com/omollohzack/arbitrum-flashloan-research)
