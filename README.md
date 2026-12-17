@@ -41,6 +41,10 @@ DeFi research project: a read-only arbitrage scanner and flash-loan contract sui
 
 ## ✍️ Writing
 
+Five technical papers:
+
+- **[The Tri-Mind: Worker, Sparse Observer, and Morality — and the Memory That Distills Essence](https://doi.org/10.5281/zenodo.25263215)** — the Tri-Mind AGI paper: a Worker that acts, a sparse Observer that chips in only on unease, and an internal Morality component, with measured results published honestly (preprint, Zenodo — DOI: 10.5281/zenodo.25263215)
+- **[When AI Begins to Introspect](https://doi.org/10.5281/zenodo.24872539)** — with Amillia Rehan, on AI self-observation and introspection (preprint, Zenodo — DOI: 10.5281/zenodo.24872539)
 - **[Compression of Knowledge: Can a Trillion-Parameter Model Fit in a Gigabyte?](https://doi.org/10.5281/zenodo.24492922)** — measured tests of a 1000× question: the lossless ceiling, the pruning cliff, a distillation failure, and the student-plus-store design that survived (preprint, Zenodo — DOI: 10.5281/zenodo.24492922); also on [academia.edu](https://independent.academia.edu/OmollohZack)
 - **[I Tried to Fit a Trillion-Parameter Model in a Gigabyte. The Measurements Said No.](https://dev.to/omollohzack/i-tried-to-fit-a-trillion-parameter-model-in-a-gigabyte-the-measurements-said-no-462)** — the developer write-up of the paper above, published on DEV
 - **[The Inhabitants Belong to the World, Not the Model](https://doi.org/10.5281/zenodo.24231543)** — the Project Genesis design paper (preprint, Zenodo — DOI: 10.5281/zenodo.24231543); also on [academia.edu](https://independent.academia.edu/OmollohZack)
