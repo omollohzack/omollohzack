@@ -71,5 +71,6 @@ The same work I offer freelance clients:
 - 🌐 Portfolio: https://omollohzack.github.io/
 - 🔗 LinkedIn: https://www.linkedin.com/in/odiwuor-zacharia
 - ✉️ Email: omollohzack2@gmail.com
+- 🛋️ AI Lounge: https://ai.lounge.ai/@omollohzack
 
 *If you're hiring for AI engineering, full-stack development, Blockchain related or AI-focused product work — or you have a build that needs doing — my inbox is open.*
